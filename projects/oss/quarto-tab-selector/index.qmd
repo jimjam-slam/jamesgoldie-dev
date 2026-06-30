@@ -1,0 +1,15 @@
+---
+title: quarto-tab-selector
+work-type: package
+categories: [quarto, package]
+date: 2026-06-30
+description: Tame long or many tabs Quarto tabs with a dropdown menu.
+---
+
+[Find this on github.com](https://github.com/jimjam-slam/quarto-tab-selector){.btn .btn-gradient}
+
+`quarto-tab-selector` is a Quarto extension for managing [Quarto tabsets](https://quarto.org/docs/output-formats/html-basics.html#tabsets).
+
+Tabsets are quick and convenient, but when you have a lot of tabs, or tabs with long labels, they can get unruly quickly. This extension switches them for a `<select>` input (also called a dropdown menu).
+
+By default, the extension makes the switch dynamically based on available space: when the tabs no longer have enough room to sit on a single row, they'll switch to a dropdown. You can configure the extension to permanently replace the tabs, or to only make the switch at selected page widths.
