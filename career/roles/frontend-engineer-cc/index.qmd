@@ -1,12 +1,53 @@
 ---
-title: Frontend Engineer
+title: Software Engineer
 subtitle: CounterCurrent
-description: "I build charts, websites and tools to help the shipping industry save fuel."
+description: "Web experiences and infrastructure to help the maritime industry save fuel."
 date: 2025-05
-date_range: May 2025 to present
+date_range: May 2025 to Nov 2026
 categories: ["role"]
 ---
 
-I currently work at CounterCurrent, a UNSW-spinoff company helping the shipping industry cut operating expenses and meet their emissions reduction targets by finding more fuel-efficient routes through the ocean.
 
-As CounterCurrent's Frontend Engineer, I build the experiences that our customers use every day, including our website, web app and reports. I've also worked on other parts of our stack, setting up our backend and getting our world-leading machine learning services into production with our customers.
+In 2025 and 2026 I worked at [CounterCurrent](https://countercurrent.ai) as a Software Engineer, building our next-generation ocean forecasting and navigation tools. Though I specialised in our frontend user experience, I also contributed significantly to our infrastructure, customer operations and other areas of the startup.
+
+I specialised in our frontend user experience, building full-stack infrastructure to securely serve global forecasts, route optimisations and sensor observations to maritime customers. I also developed bespoke mapping tools to seamlessly blend the display of global and regional forecasts on a single map for customers.
+
+:::::{#cc-carousel .carousel .slide}
+::::{.carousel-inner}
+:::{.carousel-item .active}
+![](cc-1.png){.d-block .w-100 alt="The fleet map view, displaying a bathymetry layer  in the globe projection."}
+:::
+
+:::{.carousel-item}
+![](cc-2.png){.d-block .w-100 alt="The fleet map view, displaying an ocean currents layer in the Indian Ocean with shading and particles in the globe projection."}
+:::
+
+:::{.carousel-item}
+![](cc-3.png){.d-block .w-100 alt="The forecast view, showing a map with ocean currents as shading and particles. An optimised route is drawn in orange, with a popup displaying forecast conditions at that point for several variables. The full forecast for these variables is also shown along the bottom, below a timeline."}
+:::
+
+:::{.carousel-item}
+![](cc-4.png){.d-block .w-100 alt="The sensor view, showing a map off the coast of South Africa with a sensor trail drawn, shaded by observed air temperature. The left pane shows a wind rose, along with selections for different sernsor variables and data visualisation types."}
+:::
+
+```{=html}
+<button class="carousel-control-prev" type="button" data-bs-target="#cc-carousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#cc-carousel" data-bs-slide="next">
+  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  <span class="visually-hidden">Next</span>
+</button>
+```
+
+::::
+:::::
+
+Of course, I also contributed to other areas of the business, including:
+
+- Analysing sensor data to identify marketing opportunities for customers
+- Building a data-driven marketing channel to showcase routing products with live data
+- Creating visualisations, schematics and animations for marketing channels and investor communications
+- Maintaining and enhancing relationships with ship masters, improving customer engagement with the product
+- Installing sensors aboard a customer ship in person

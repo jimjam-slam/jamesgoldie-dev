@@ -10,15 +10,15 @@ about:
   image-shape: round
   image-width: 10em
   links:
-    - icon: bluesky
-      text: Bluesky
-      aria-label: "James's Bluesky"
-      href: https://bsky.app/profile/jimjamslam.bsky.social
-      target: _blank
     - icon: linkedin
       text: LinkedIn
       aria-label: "James's LinkedIn"
       href: https://www.linkedin.com/in/jamesgoldie
+      target: _blank
+    - icon: bluesky
+      text: Bluesky
+      aria-label: "James's Bluesky"
+      href: https://bsky.app/profile/jimjamslam.bsky.social
       target: _blank
     - icon: github
       text: GitHub
@@ -50,9 +50,9 @@ page-layout: article
 ::::
 
 ::::{.g-col-lg-6 .g-col-12 .intro}
-I'm James, a data journalist, researcher and software engineer.
+**I'm James, a data journalist, researcher and software engineer.**
 
-I have a broad set of skills around analysing, visualising and communicating data. In the last few years I've [used those skills](/career/) to help Australians understand climate change and make journalistic graphics free and open. Now I use them to help the shipping industry [save fuel](https://countercurrent.ai).
+I have a broad set of skills around analysing, visualising and communicating data. In the past I've [used those skills](/career/) for everything from helping Australians understand climate change and make journalistic graphics free and open. Most recently I was building bespoke mapping tools to help the maritime industry [save fuel](/career/roles/frontend-engineer-cc).
 
 I can use those skills to [help you too!](/services/) Whether you need a consultant to build dashboards and websites, or you're looking to train your team in data analysis and visualisation, I'm your guy.
 
