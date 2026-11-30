@@ -260,6 +260,10 @@ details > summary {
   
   .description {
     text-align: center;
+
+    @include media-breakpoint-down(lg) {
+      text-align: start;
+    }
   }
   
   // homepage socials
