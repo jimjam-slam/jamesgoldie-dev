@@ -1,7 +1,7 @@
 ---
 title: "Climate + health researcher"
-subtitle: "UNSW Sydney"
-description: "I completed a PhD with UNSW, focusing on how to identify dangerously hot days and how they might change in the future."
+subtitle: "PhD with UNSW Sydney"
+description: "Researching how to identify dangerously hot days and how they might change in the future."
 categories: ["role"]
 date: 2014-08-01
 date_range: Aug 2014 to Mar 2019
