@@ -130,13 +130,13 @@ body {
     outline: 0px solid transparent;
     box-shadow: $standard-shadow;
     border-radius: 2em;
-    transition: transform 0.2s ease-in-out;
+    transition: transform 0.4s ease-in-out;
 
   }
 
   .btn-gradient:hover,
   .btn-gradient:focus-within {
-    transform: scale(1.1);
+    transform: scale(1.05);
     color: $body-bg;
   }
 }
