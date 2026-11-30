@@ -19,6 +19,10 @@ resources:
 </style>
 ```
 
+:::{.callout-tip}
+**2026 update:** Obsidian now has a fully-featured VTT called [Atlas](https://atlas-vtt.dev). It's absolutely rad and does everything you expect from a VTT for free, including the stuff I talk about here. Go check it out!
+:::
+
 Like all the D&D nerds who love productivity tools, I'm always on the lookout for a way to overengineer my game.
 
 :::{style="text-align: center;"}
