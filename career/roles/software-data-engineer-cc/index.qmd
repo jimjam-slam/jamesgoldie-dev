@@ -46,6 +46,7 @@ In particular, I led the development of our novel mapping technology, building b
 
 Of course, I also contributed to other areas of the business, including:
 
+* Building infrastructure using infrastructure-as-code tools to support customer and internal outcomes
 * Analysing sensor data to identify marketing opportunities for customers
 * Building a full-stack, data-driven marketing channel to showcase routing products with live data
 * Creating visualisations, schematics and animations for marketing channels, investor communications and customer success
