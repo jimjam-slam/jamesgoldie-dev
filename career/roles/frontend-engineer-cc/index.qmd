@@ -8,9 +8,9 @@ categories: ["role"]
 ---
 
 
-In 2025 and 2026 I worked at [CounterCurrent](https://countercurrent.ai) as a Software Engineer, building our next-generation ocean forecasting and navigation tools. Though I specialised in our frontend user experience, I also contributed significantly to our infrastructure, customer operations and other areas of the startup.
+In 2025 and 2026 I worked at [CounterCurrent](https://countercurrent.ai) as a Software & Data Engineer, building our next-generation ocean forecasting and navigation tools. Though I specialised in our frontend user experience, I also contributed significantly to our infrastructure, customer operations and other areas of the startup.
 
-I specialised in our frontend user experience, building full-stack infrastructure to securely serve global forecasts, route optimisations and sensor observations to maritime customers. I also developed bespoke mapping tools to seamlessly blend the display of global and regional forecasts on a single map for customers.
+In particular, I led the development of our novel mapping technology, building both frontend libraries and backend infrastructure to securely serve our global forecasts, route optimisations and sensor observations to maritime customers. Our tools seamlessly blend the display of global and regional forecasts on a single map vessel recommendations for customers.
 
 :::::{#cc-carousel .carousel .slide}
 ::::{.carousel-inner}
@@ -46,8 +46,7 @@ I specialised in our frontend user experience, building full-stack infrastructur
 
 Of course, I also contributed to other areas of the business, including:
 
-- Analysing sensor data to identify marketing opportunities for customers
-- Building a data-driven marketing channel to showcase routing products with live data
-- Creating visualisations, schematics and animations for marketing channels and investor communications
-- Maintaining and enhancing relationships with ship masters, improving customer engagement with the product
-- Installing sensors aboard a customer ship in person
+* Analysing sensor data to identify marketing opportunities for customers
+* Building a full-stack, data-driven marketing channel to showcase routing products with live data
+* Creating visualisations, schematics and animations for marketing channels, investor communications and customer success
+* Supporting customer relationships and improving customer engagement with both remote support and in-person sensor installations aboard vessels
